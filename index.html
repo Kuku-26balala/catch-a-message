@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Catch a Message</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game">
+        <img id="machine" src="machine.png">
+        <img id="claw" src="claw.png">
+    </div>
+
+<!-- Instructions -->
+<div id="instructions">
+    <h2>How to Play</h2>
+
+    <p>Think of a question, then grab a box to discover your answer.</p>
+
+    <p>
+        <kbd>A</kbd>
+        <kbd>D</kbd>
+        Move the claw
+    </p>
+
+    <p>
+        <kbd>SPACE</kbd>
+        Catch your answer
+    </p>
+</div>
+    
+<!-- Hidden message pop-up -->
+<div id="message-popup" hidden>
+    <div id="message-card">
+        <h2>Your Answer</h2>
+        <p id="message"></p>
+
+<!-- Close the message and play again -->
+        <button id="close-btn">Try Again</button>
+    </div>
+</div>
+
+<footer>
+    <p>Designed by Jinjing · MEDP 270 · 2026</p>
+
+    <p>Base models:
+        <a href="https://skfb.ly/oHAT9" target="_blank">Claw Machine by NicoleT.13Art</a>
+        |
+        <a href="https://skfb.ly/ouW8R" target="_blank">Claw by Faraaz</a>
+    </p>
+
+    <p>Modified and retextured by Jinjing</p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
